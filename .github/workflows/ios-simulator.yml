@@ -50,6 +50,25 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             build
 
+      - name: Build for iPhone (unsigned validation)
+        run: |
+          xcodebuild \
+            -workspace ios/App/App.xcworkspace \
+            -scheme App \
+            -configuration Debug \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DeviceDerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Upload iPhone device build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Finora-iPhone-Unsigned
+          path: build/DeviceDerivedData/Build/Products/Debug-iphoneos/App.app
+          if-no-files-found: error
+          retention-days: 7
+
       - name: Upload simulator app
         uses: actions/upload-artifact@v4
         with:
