@@ -373,6 +373,51 @@ body{
   }
 }
 
+
+
+/* Compact, scrollable operation sheet on phones */
+@media(max-width:520px){
+  #modal{
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    padding:0 8px calc(8px + env(safe-area-inset-bottom, 0px));
+    height:100%;
+    height:100dvh;
+    overflow:hidden;
+  }
+  #modal>.card{
+    width:100%;
+    max-width:100%;
+    max-height:calc(100dvh - 12px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    padding:14px 14px calc(12px + env(safe-area-inset-bottom, 0px));
+    overflow-x:hidden;
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+    overscroll-behavior:contain;
+    border-radius:20px 20px 14px 14px;
+  }
+  #modal .voice-panel{margin-bottom:10px}
+  #modal .voice-panel textarea{min-height:64px;max-height:96px}
+  #modal .voice-actions{gap:7px}
+  #modal #operationForm .formgrid{gap:10px}
+  #modal #operationForm .field{margin:0}
+  #modal #operationForm .actions{
+    position:sticky;
+    bottom:-1px;
+    z-index:3;
+    margin:12px -14px -12px!important;
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    background:linear-gradient(180deg,rgba(27,23,39,.88),#1b1727 24%);
+    border-top:1px solid #51436a;
+  }
+  #modal #operationForm .actions .btn{
+    width:100%;
+    min-height:48px;
+    touch-action:manipulation;
+  }
+}
+
 </style></head>
 <body>
 <div id="launchSplash" aria-hidden="true"><div class="launch-orb"></div><div class="launch-content"><img class="launch-logo" src="icon.svg" alt=""><div class="launch-name">Finora <span>AI</span></div><div class="launch-caption">Your money. Your clarity.</div></div></div>
