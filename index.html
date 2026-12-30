@@ -360,6 +360,38 @@ button,a{touch-action:manipulation}
  }
 }
 
+
+
+/* iPhone safe-area + reachable account controls */
+@media(max-width:800px){
+  #appRoot .app{
+    padding-top:calc(16px + env(safe-area-inset-top, 0px));
+  }
+  #appRoot .top{
+    position:relative;
+    z-index:10;
+    align-items:center;
+    gap:12px;
+  }
+  #appRoot .topright{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    flex:0 0 auto;
+    position:relative;
+    z-index:11;
+  }
+  #appRoot .topright .btn{
+    min-height:44px;
+    min-width:76px;
+    padding:10px 14px;
+    position:relative;
+    z-index:12;
+    touch-action:manipulation;
+    -webkit-tap-highlight-color:transparent;
+  }
+}
+
 </style></head>
 <body>
 <div id="launchSplash" aria-hidden="true"><div class="launch-orb"></div><div class="launch-content"><img class="launch-logo" src="icon.svg" alt=""><div class="launch-name">Finora <span>AI</span></div><div class="launch-caption">Your money. Your clarity.</div></div></div>
