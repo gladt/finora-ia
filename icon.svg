@@ -1,14 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 <defs>
- <radialGradient id="bg" cx="25%" cy="12%" r="95%"><stop stop-color="#39205f"/><stop offset=".52" stop-color="#17152d"/><stop offset="1" stop-color="#080d1b"/></radialGradient>
- <linearGradient id="aurora" x1="70" y1="430" x2="430" y2="70" gradientUnits="userSpaceOnUse"><stop stop-color="#7545f5"/><stop offset=".48" stop-color="#a56cff"/><stop offset="1" stop-color="#55d8ff"/></linearGradient>
- <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="17" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <linearGradient id="bg" x1="58" y1="20" x2="452" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#343b47"/><stop offset=".48" stop-color="#151a23"/><stop offset="1" stop-color="#07090e"/></linearGradient>
+ <linearGradient id="chrome" x1="122" y1="95" x2="393" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#fff"/><stop offset=".18" stop-color="#aeb8c7"/><stop offset=".36" stop-color="#596474"/><stop offset=".53" stop-color="#f8fbff"/><stop offset=".72" stop-color="#8995a5"/><stop offset=".88" stop-color="#e6ebf3"/><stop offset="1" stop-color="#657080"/></linearGradient>
+ <linearGradient id="edge" x1="140" y1="350" x2="390" y2="120" gradientUnits="userSpaceOnUse"><stop stop-color="#8f7bd4"/><stop offset=".55" stop-color="#dce5f2"/><stop offset="1" stop-color="#73d9f5"/></linearGradient>
+ <radialGradient id="sheen" cx="30%" cy="10%" r="85%"><stop stop-color="#fff" stop-opacity=".24"/><stop offset=".52" stop-color="#b9c5d8" stop-opacity=".04"/><stop offset="1" stop-color="#000" stop-opacity=".18"/></radialGradient>
+ <filter id="shadow" x="-35%" y="-35%" width="170%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="13" result="blur"/><feOffset dy="8"/><feColorMatrix type="matrix" values="0 0 0 0 0.02 0 0 0 0 0.03 0 0 0 0 0.06 0 0 0 .7 0"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <rect width="512" height="512" rx="116" fill="url(#bg)"/>
-<circle cx="390" cy="112" r="115" fill="#2878d8" opacity=".12"/>
-<circle cx="118" cy="402" r="150" fill="#803eff" opacity=".13"/>
-<path d="M142 344c0-91 51-176 133-203 36-12 75-8 103 11" fill="none" stroke="url(#aurora)" stroke-width="42" stroke-linecap="round" filter="url(#glow)"/>
-<path d="M145 344h105c67 0 118-47 118-113" fill="none" stroke="url(#aurora)" stroke-width="42" stroke-linecap="round"/>
-<path d="M250 344h117" fill="none" stroke="url(#aurora)" stroke-width="42" stroke-linecap="round"/>
-<circle cx="378" cy="150" r="20" fill="#69d9ff" filter="url(#glow)"/>
+<rect x="1" y="1" width="510" height="510" rx="115" fill="url(#sheen)" stroke="#dce5f2" stroke-opacity=".22" stroke-width="2"/>
+<circle cx="405" cy="106" r="118" fill="#6bcff2" opacity=".08"/>
+<circle cx="104" cy="412" r="145" fill="#9a84e6" opacity=".10"/>
+<path d="M142 344c0-91 51-176 133-203 36-12 75-8 103 11" fill="none" stroke="#9eabc0" stroke-opacity=".28" stroke-width="52" stroke-linecap="round" filter="url(#shadow)"/>
+<path d="M142 344c0-91 51-176 133-203 36-12 75-8 103 11" fill="none" stroke="url(#chrome)" stroke-width="42" stroke-linecap="round"/>
+<path d="M145 344h105c67 0 118-47 118-113" fill="none" stroke="url(#chrome)" stroke-width="42" stroke-linecap="round"/>
+<path d="M250 344h117" fill="none" stroke="url(#edge)" stroke-width="42" stroke-linecap="round"/>
+<circle cx="378" cy="150" r="20" fill="#d9f4ff" stroke="#fff" stroke-opacity=".8" stroke-width="3"/>
+<circle cx="378" cy="150" r="7" fill="#fff"/>
 </svg>
