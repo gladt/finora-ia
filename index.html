@@ -115,6 +115,95 @@ html,body{width:100%;max-width:100%;overflow-x:clip}
 .voice-record-btn{touch-action:manipulation;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;min-height:48px}
 .voice-record-btn.recording{background:linear-gradient(110deg,#f04468,#d62d58)!important;box-shadow:0 0 0 0 #ff456a88;animation:voicePulse 1.15s ease-in-out infinite}
 @keyframes voicePulse{0%,100%{box-shadow:0 0 0 0 #ff456a55}50%{box-shadow:0 0 0 9px #ff456a00}}
+
+/* Finora Silver Metal design system */
+:root{
+ --bg:#08090d;--panel:#17191f;--panel2:#22252d;--line:#555b68;
+ --text:#f5f7fb;--muted:#aeb5c2;--purple:#a98cff;--purple2:#7655d9;
+ --blue:#65cfff;--green:#55d9b0;--red:#ff7899;
+ --metal-hi:#ffffff;--metal-mid:#c9ced7;--metal-low:#737b89;--metal-dark:#343a45;
+}
+body{
+ background:
+  radial-gradient(ellipse at 12% 0%,#8d98b522 0,transparent 34%),
+  radial-gradient(ellipse at 88% 12%,#6e58b52a 0,transparent 31%),
+  radial-gradient(ellipse at 50% 100%,#26364a33 0,transparent 40%),var(--bg);
+}
+.brand{letter-spacing:-.7px}
+.logo{
+ background:linear-gradient(145deg,#fff 0%,#cbd1da 23%,#737d8c 48%,#eef1f6 68%,#626b79 100%);
+ color:#10131a;border:1px solid #ffffff99;
+ box-shadow:inset 0 1px 2px #fff,0 5px 22px #bfc9dc35;
+}
+.card{
+ background:linear-gradient(145deg,#252932ed 0%,#171a21f5 48%,#111319f5 100%);
+ border:1px solid #69717f88;
+ box-shadow:inset 0 1px 0 #ffffff20,0 14px 36px #0008;
+ backdrop-filter:blur(18px);
+}
+.balance{
+ background:
+  radial-gradient(ellipse at 88% 12%,#aebbdc55,transparent 35%),
+  radial-gradient(ellipse at 8% 100%,#7662b555,transparent 48%),
+  linear-gradient(125deg,#535b69 0%,#292e39 38%,#151821 100%);
+ border:1px solid #cbd3e188;
+ box-shadow:inset 0 1px 0 #ffffff55,0 16px 42px #0009,0 0 30px #aab8d21a;
+}
+.label,.muted,.itemsub{color:#b5bdca}
+.nav{border:1px solid transparent;transition:all .2s ease}
+.nav.active,.nav:hover{
+ color:#fff;background:linear-gradient(110deg,#727b89,#3c4554 48%,#6656a1);
+ border-color:#c5cfdd99;box-shadow:inset 0 1px 0 #ffffff55,0 7px 22px #0007;
+}
+.btn{
+ color:#151922;
+ background:linear-gradient(180deg,#ffffff 0%,#dce1e8 17%,#aeb7c4 46%,#eef1f5 57%,#929cab 100%);
+ border:1px solid #f5f7ffcc;
+ box-shadow:inset 0 1px 1px #fff, inset 0 -2px 3px #4a536355,0 7px 22px #0008,0 0 18px #b9c9e522;
+ text-shadow:0 1px 0 #fff8;transition:transform .16s ease,filter .16s ease,box-shadow .16s ease;
+}
+.btn:active{transform:translateY(1px) scale(.985);filter:brightness(1.08)}
+.btn.secondary{
+ color:#e7ebf2;background:linear-gradient(145deg,#3b414d,#222731);
+ border:1px solid #8e98a888;box-shadow:inset 0 1px 0 #ffffff22,0 5px 16px #0006;text-shadow:none;
+}
+.btn.ghost{
+ color:#dce2ed;background:linear-gradient(145deg,#ffffff0d,#8c98ab0a);
+ border:1px solid #8f9aab88;box-shadow:inset 0 1px 0 #ffffff1a;text-shadow:none;
+}
+.stat-icon,.circleicon{
+ color:#f1f4fa;background:linear-gradient(145deg,#727b89,#343b47 52%,#20252e);
+ border:1px solid #aeb8c888;box-shadow:inset 0 1px 0 #ffffff55,0 5px 14px #0007;
+}
+.pill{background:linear-gradient(120deg,#444b58,#292f3a);color:#e5eaf2;border:1px solid #8993a366}
+.field input,.field select,.chatinput,.voice-panel textarea{
+ background:linear-gradient(145deg,#101319,#1a1e27);border-color:#626c7c;color:#f5f7fb;
+}
+.field input:focus,.field select:focus{border-color:#b9c9e8;box-shadow:0 0 0 3px #a8b8d522}
+.voice-panel{
+ background:linear-gradient(120deg,#333744cc,#1c2633cc);
+ border-color:#8995a8;box-shadow:inset 0 1px 0 #ffffff22;
+}
+.mobilebar{
+ background:#11141beF;border-top-color:#6e788888;
+ box-shadow:0 -8px 30px #0008;
+}
+.mobilebar button.active{color:#e2e8f4}
+.aurora-strip{background:linear-gradient(90deg,#f3f5fa,#8994a4,#b9a5ff,#74cfff,#f3f5fa)}
+.donut{filter:drop-shadow(0 0 16px #b7c8e533)}
+.auth-screen{
+ background:radial-gradient(ellipse at 15% 15%,#7b6a9c55,transparent 38%),radial-gradient(ellipse at 90% 80%,#477d9a44,transparent 36%),#08090d;
+}
+.auth-card{
+ background:linear-gradient(145deg,#282d37f5,#141820f7);
+ border-color:#8792a588;box-shadow:inset 0 1px 0 #ffffff22,0 24px 75px #000b;
+}
+.auth-card .field input{border-color:#687384;background:#10141b}
+.auth-switch{color:#c5b5ff}
+.launch-orb{background:conic-gradient(from 210deg,#8993a3,#f5f7fb,#8f7bc9,#65cfff,#8993a3);opacity:.25}
+.launch-name span{background:linear-gradient(100deg,#f3f5f8,#aab4c3 42%,#b49cff 72%,#73d7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
 </style></head>
 <body>
 <div id="launchSplash" aria-hidden="true"><div class="launch-orb"></div><div class="launch-content"><img class="launch-logo" src="icon.svg" alt=""><div class="launch-name">Finora <span>AI</span></div><div class="launch-caption">Your money. Your clarity.</div></div></div>
