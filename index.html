@@ -204,6 +204,63 @@ body{
 .launch-name span{background:linear-gradient(100deg,#f3f5f8,#aab4c3 42%,#b49cff 72%,#73d7ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+/* Silver Metal — dedicated authentication screen */
+#authScreen.auth-screen{
+ min-height:100vh;min-height:100dvh;box-sizing:border-box;
+ padding:max(24px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom));
+ background:
+  radial-gradient(ellipse at 50% 0%,#dce4f02b 0,transparent 34%),
+  radial-gradient(ellipse at 92% 78%,#8d7acb22 0,transparent 32%),
+  radial-gradient(ellipse at 8% 85%,#65cfff18 0,transparent 30%),#080a0f;
+}
+#authScreen .auth-card{
+ width:min(440px,100%);box-sizing:border-box;padding:30px 26px 25px;
+ border:1px solid #aeb8c77a;border-radius:28px;
+ background:linear-gradient(145deg,#303641f2 0%,#1b2029f5 42%,#11151df7 100%);
+ box-shadow:inset 0 1px 0 #ffffff35,inset 0 -1px 0 #0009,0 28px 80px #000b,0 0 42px #aab9d018;
+ backdrop-filter:blur(24px);
+}
+#authScreen .brand{display:flex;align-items:center;gap:9px;font-size:25px;font-weight:800;letter-spacing:-.8px;color:#f5f7fb}
+#authScreen .brand>span{color:#c6d0df!important;background:linear-gradient(110deg,#fff,#aeb9ca 55%,#c2adff);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#authScreen .brand .logo{
+ width:42px;height:42px;flex:0 0 42px;padding:7px;border-radius:14px;
+ background:linear-gradient(145deg,#fff 0%,#cbd2dd 22%,#687383 52%,#edf1f7 72%,#7d8796 100%);
+ border:1px solid #ffffffbd;box-shadow:inset 0 1px 2px #fff,0 7px 22px #aebdd233;
+}
+#authScreen .brand .logo svg{filter:drop-shadow(0 1px 1px #fff8)}
+#authScreen .auth-card h1{margin:25px 0 7px;font-size:29px;letter-spacing:-.8px;color:#f7f8fb}
+#authScreen #authSubtitle{color:#b6bfcd;line-height:1.55;font-size:13px}
+#authScreen .auth-card .field{margin-top:19px}
+#authScreen .auth-card .field label{display:block;margin:0 0 8px;color:#d7dce5;font-size:13px;font-weight:600;letter-spacing:.15px}
+#authScreen .auth-card .field input{
+ width:100%;height:50px;box-sizing:border-box;padding:0 15px;border-radius:14px;
+ color:#f8faff;background:linear-gradient(145deg,#0d1118,#202630);
+ border:1px solid #758194;box-shadow:inset 0 2px 6px #0008,inset 0 1px 0 #ffffff0d;
+ outline:none;transition:border-color .2s,box-shadow .2s;
+}
+#authScreen .auth-card .field input::placeholder{color:#778292}
+#authScreen .auth-card .field input:focus{border-color:#d4deed;box-shadow:inset 0 2px 6px #0008,0 0 0 3px #c5d5ed20,0 0 20px #b5c8e51a}
+#authScreen #authSubmit.btn{
+ min-height:52px;margin-top:23px!important;border-radius:15px;
+ color:#171c25;font-size:15px;font-weight:800;letter-spacing:.15px;
+ background:linear-gradient(180deg,#fff 0%,#e0e5ec 20%,#aeb8c7 49%,#f4f6fa 57%,#929eae 100%);
+ border:1px solid #f5f7ff;box-shadow:inset 0 1px 1px #fff, inset 0 -2px 3px #4a536355,0 9px 24px #0008,0 0 24px #c5d2e31f;
+}
+#authScreen #authSubmit.btn:active{transform:translateY(1px) scale(.99);filter:brightness(1.08)}
+#authScreen .auth-switch{
+ display:block;margin:8px auto 0;padding:13px 8px 4px;color:#d1d9e7;
+ font-size:13px;font-weight:600;text-decoration:none;
+}
+#authScreen .auth-switch:active{color:#fff}
+#authScreen .auth-message{border:1px solid #8794a7!important;border-radius:13px;background:#252d39;color:#eef3fb}
+#authScreen .notice{
+ margin-top:23px;padding:13px 14px;border:1px solid #69778966;border-radius:14px;
+ background:linear-gradient(120deg,#ffffff0b,#aab8ca0a);color:#aeb8c7;
+ font-size:11px;line-height:1.55;
+}
+@media(max-width:390px){#authScreen .auth-card{padding:25px 20px 21px;border-radius:24px}#authScreen .auth-card h1{font-size:26px}}
+
 </style></head>
 <body>
 <div id="launchSplash" aria-hidden="true"><div class="launch-orb"></div><div class="launch-content"><img class="launch-logo" src="icon.svg" alt=""><div class="launch-name">Finora <span>AI</span></div><div class="launch-caption">Your money. Your clarity.</div></div></div>
