@@ -1,0 +1,9 @@
+{
+  "appId": "com.finora.ai",
+  "appName": "Finora AI",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "automatic",
+    "preferredContentMode": "mobile"
+  }
+}
