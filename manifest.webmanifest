@@ -1,1 +1,21 @@
-{"name":"Finora AI","short_name":"Finora","description":"Личная финансовая система","start_url":"./","display":"standalone","background_color":"#0e0d16","theme_color":"#11101a","lang":"ru","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Finora AI",
+  "short_name": "Finora",
+  "description": "Личная финансовая система",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "background_color": "#090914",
+  "theme_color": "#17132a",
+  "orientation": "portrait",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
