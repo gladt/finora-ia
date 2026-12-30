@@ -27,3 +27,10 @@ This branch prepares the existing static Finora web app for a Capacitor-based iO
 
 ## Important
 This setup is a starting point, not a finished or signed iOS app. It does not yet implement native plugins or guarantee App Store approval. Xcode on macOS (local or cloud) is required to generate, sign, run and upload the iOS build. TestFlight itself has no separate fee, but App Store Connect distribution requires Apple Developer Program membership.
+
+## No-Mac development path
+The repository includes a GitHub Actions workflow at `.github/workflows/ios-simulator.yml`. Push changes to `ios-preparation` or run it manually from the Actions tab. It uses a hosted macOS runner to generate the Capacitor iOS project and build an **unsigned iOS Simulator app**.
+
+This artifact is useful for CI validation, but it is not an installable iPhone/TestFlight build. A signed device archive requires Apple signing credentials and an Apple Developer Program membership. We can later add signing to CI using protected GitHub Actions secrets; never commit certificates, private keys, Apple passwords, or Supabase service-role keys.
+
+GitHub-hosted macOS runner availability and usage charges depend on repository plan and current GitHub billing rules. See GitHub's runner documentation before enabling repeated builds.
