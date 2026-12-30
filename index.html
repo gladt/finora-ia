@@ -261,6 +261,86 @@ body{
 }
 @media(max-width:390px){#authScreen .auth-card{padding:25px 20px 21px;border-radius:24px}#authScreen .auth-card h1{font-size:26px}}
 
+
+/* Finora Liquid Silver — auth screen refinement */
+#authScreen.auth-screen{
+ position:relative;isolation:isolate;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 50% -8%,#eef4ff30 0,transparent 34%),
+  radial-gradient(ellipse at 8% 72%,#8c72d633 0,transparent 34%),
+  radial-gradient(ellipse at 94% 82%,#54c8f333 0,transparent 32%),
+  linear-gradient(145deg,#090b11 0%,#171b24 48%,#080a10 100%);
+}
+#authScreen.auth-screen:before,#authScreen.auth-screen:after{
+ content:"";position:absolute;z-index:-1;pointer-events:none;border-radius:50%;
+ filter:blur(2px);transform:rotate(-28deg);
+}
+#authScreen.auth-screen:before{
+ width: min(82vw,560px);height:120px;top:9%;left:-18%;
+ background:linear-gradient(90deg,transparent 0%,#ffffff05 18%,#dce6f766 46%,#9d8be955 62%,#64d4f344 76%,transparent 100%);
+ box-shadow:0 0 55px #c7d7f322;
+}
+#authScreen.auth-screen:after{
+ width:min(78vw,520px);height:95px;bottom:13%;right:-24%;
+ background:linear-gradient(90deg,transparent,#aebbd733 32%,#ffffff66 49%,#75cfff44 68%,transparent);
+ box-shadow:0 0 60px #8ca9d522;
+}
+#authScreen .auth-card{
+ position:relative;overflow:hidden;
+ background:
+  radial-gradient(ellipse at 86% 0%,#dce7f21b 0,transparent 34%),
+  linear-gradient(145deg,#343b47f5 0%,#202631f7 28%,#131821fa 68%,#20202df7 100%);
+ border:1px solid transparent;
+ background-clip:padding-box;
+ box-shadow:inset 0 1px 0 #ffffff55,inset 0 -1px 0 #000b,0 28px 85px #000c,0 0 42px #a8b8d31e,0 0 32px #8e72d51b;
+}
+#authScreen .auth-card:before{
+ content:"";position:absolute;inset:0 0 auto;height:1px;pointer-events:none;
+ background:linear-gradient(90deg,transparent,#fff,#b9c9df,#b49cff,#70d9ff,transparent);
+ opacity:.9;
+}
+#authScreen .auth-card:after{
+ content:"";position:absolute;top:-90px;right:-130px;width:270px;height:180px;pointer-events:none;
+ border-radius:50%;transform:rotate(-28deg);
+ background:linear-gradient(115deg,transparent 28%,#ffffff0d 42%,#e7eefb35 49%,#9faec51c 55%,transparent 70%);
+ filter:blur(2px);
+}
+#authScreen .brand{position:relative;z-index:1;letter-spacing:-1px}
+#authScreen .brand .logo{
+ background:linear-gradient(145deg,#ffffff 0%,#e1e6ee 16%,#8c97a8 38%,#f9fbff 53%,#737f90 72%,#dbe2ec 88%,#626e80 100%);
+ border:1px solid #f5f8ff;
+ box-shadow:inset 0 2px 3px #fff, inset 0 -3px 5px #46505e88,0 5px 22px #bdcce344,0 0 20px #7bcfff22;
+}
+#authScreen .brand .logo svg{filter:drop-shadow(0 1px 2px #fff8) drop-shadow(0 0 5px #a9a1ff66)}
+#authScreen .brand>span{
+ background:linear-gradient(100deg,#fff 0%,#c4ccd8 42%,#b8a4ff 75%,#78dcff 100%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+}
+#authScreen .auth-card h1{
+ background:linear-gradient(100deg,#fff 0%,#d6dce6 48%,#b9c6d9 76%,#c5b4ff 100%);
+ -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+#authScreen .auth-card .field input{
+ background:linear-gradient(145deg,#0b0f16 0%,#252c37 48%,#121720 100%);
+ border:1px solid #8995a8;
+ box-shadow:inset 0 2px 7px #000b,inset 0 1px 0 #ffffff17,0 1px 0 #ffffff0b;
+}
+#authScreen .auth-card .field input:focus{
+ border-color:#dce7f7;box-shadow:inset 0 2px 7px #000b,0 0 0 3px #aabde82c,0 0 24px #8f83e533;
+}
+#authScreen #authSubmit.btn{
+ background:linear-gradient(110deg,#fdfefe 0%,#cbd2dc 16%,#8994a4 34%,#f7f9fc 49%,#aeb9c8 66%,#e5eaf1 82%,#778394 100%);
+ border:1px solid #f6f8ff;
+ box-shadow:inset 0 1px 2px #fff,inset 0 -3px 5px #515c6c88,0 9px 25px #0009,0 0 25px #9eb4d633,0 0 24px #a58aff18;
+}
+#authScreen .auth-switch{
+ color:#d5d8e5;text-shadow:0 0 14px #9e8ce744;
+}
+#authScreen .notice{
+ background:linear-gradient(105deg,#ffffff0c,#b7c5d50d 45%,#8b78c314);
+ border-color:#9ca9bc66;color:#bfc8d5;
+}
+
 </style></head>
 <body>
 <div id="launchSplash" aria-hidden="true"><div class="launch-orb"></div><div class="launch-content"><img class="launch-logo" src="icon.svg" alt=""><div class="launch-name">Finora <span>AI</span></div><div class="launch-caption">Your money. Your clarity.</div></div></div>
